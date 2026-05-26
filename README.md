@@ -26,7 +26,7 @@ Este proyecto evalúa diferentes modelos de clasificación supervisada para pred
 | `notebooks/04_adult_dr_optimization.ipynb` | Re-entrenamiento con GridSearchCV de los 2 mejores modelos sobre los espacios PCA y UMAP. |
 | `Informe/` | Informe final del proyecto en formato PDF (IEEE). |
 | `results/tables/` | Tablas generadas durante la experimentación. |
-| `results/figures/` | Figuras usadas en el informe. |
+| `results/figures/` | Figuras usadas en el informe y generadas en las notebooks. |
 
 ## Modelos evaluados
 
