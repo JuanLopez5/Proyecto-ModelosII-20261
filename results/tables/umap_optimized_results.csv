@@ -1,0 +1,3 @@
+Modelo,Espacio,Optimizado,n_components,Reduccion (%),F1 CV (mu),F1 CV (sigma),IC 95% inf,IC 95% sup,F1 Test,Prec Test,Recall Test,AUC-ROC,Accuracy,Mejores params,Tiempo (min)
+XGBoost,UMAP,Si (NB4),30,65.91,0.64,0.0094,0.6212,0.6588,0.6181,0.6067,0.63,0.8584,0.8161,"{'learning_rate': 0.1, 'max_depth': 6, 'n_estimators': 200, 'subsample': 0.8}",0.34
+CatBoost,UMAP,Si (NB4),30,65.91,0.6343,0.0079,0.6185,0.65,0.6158,0.6115,0.6201,0.8543,0.8172,"{'depth': 6, 'iterations': 200, 'learning_rate': 0.1}",0.62

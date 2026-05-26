@@ -1,0 +1,16 @@
+Variable,Tipo,Acción,Justificación
+age,Numérica,StandardScaler,"Requerido para KNN, SVM, MLP. Distribución asimétrica leve."
+fnlwgt,Numérica,StandardScaler,Baja MI con el target. Se conserva para no descartar información censal.
+education-num,Numérica,StandardScaler,Alta capacidad discriminativa (MI alto).
+education,Categórica ordinal,ELIMINAR,Mapeo 1:1 con education-num → redundante.
+capital-gain,Numérica,StandardScaler,Alta discriminación para >50K. ~91% son ceros.
+capital-loss,Numérica,StandardScaler,Discriminativa. ~95% son ceros.
+hours-per-week,Numérica,StandardScaler,Discriminativa. Escala variable (1-99 h).
+workclass,Categórica nominal,SimpleImputer(moda) + OHE,5.64% faltantes. Sin orden natural.
+marital-status,Categórica nominal,One-Hot Encoding,Alta V de Cramér con el target.
+occupation,Categórica nominal,SimpleImputer(moda) + OHE,5.66% faltantes. Alta variabilidad entre clases.
+relationship,Categórica nominal,One-Hot Encoding,Alta V de Cramér. Aporta info más allá de marital-status.
+race,Categórica nominal,One-Hot Encoding,V de Cramér baja pero se conserva.
+sex,Binaria,"Binario (Male=1, Female=0)",Solo 2 categorías. V de Cramér moderada.
+native-country,Categórica nominal,SimpleImputer(moda) + OHE,1.79% faltantes. Dominada por US (~90%).
+income,Objetivo binario,LabelEncoding (>50K=1),Variable objetivo de clasificación binaria.

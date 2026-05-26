@@ -1,0 +1,9 @@
+Variable,Chi2,p-valor,V de Cramér
+relationship,10088.72,0.0,0.4545
+marital-status,9816.02,0.0,0.4483
+education,6537.97,0.0,0.3659
+occupation,5983.16,0.0,0.35
+sex,2248.85,0.0,0.2146
+workclass,1610.75,0.0,0.1816
+race,487.03,4.2843777102235e-104,0.0999
+native-country,452.23,1.0356184275397302e-70,0.0962

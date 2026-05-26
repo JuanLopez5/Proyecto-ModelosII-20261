@@ -1,0 +1,9 @@
+Modelo,F1 Baseline,F1 + SMOTE,F1 Final (Test),Ganancia SMOTE (%),Ganancia GridSearch (%)
+XGBoost,0.7113,0.7202,0.7149,1.25,-0.74
+CatBoost,0.7139,0.7228,0.7119,1.25,-1.51
+Random Forest,0.6791,0.6852,0.6981,0.9,1.88
+Logistic Regression,0.6592,0.6856,0.6812,4.0,-0.64
+Decision Tree,0.6189,0.6189,0.6772,0.0,9.42
+KNN,0.6403,0.6456,0.6707,0.83,3.89
+SVM,0.6657,0.6657,0.6598,0.0,-0.89
+MLP,0.659,0.6674,0.6573,1.27,-1.51

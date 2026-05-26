@@ -1,0 +1,4 @@
+Referencia,Modelo,Dataset,Metrica principal,Valor reportado,Validacion
+Chakrabarty & Biswas (2018),Gradient Boosting,Adult UCI,Accuracy,88.16%,Train/Test split
+Oleiwi et al. (2025),SVM + RFE,Adult UCI,Accuracy / Recall,82.6% / 88.9%,K-Fold CV
+ESTE PROYECTO (mejor modelo),XGBoost,Adult UCI,F1-score / AUC-ROC,0.7149 / 0.9259,StratifiedKFold(5) + Test UCI

@@ -1,0 +1,19 @@
+# Dataset raw files (large, regenerable via make_csv.py)
+dataset/adult.csv
+dataset/adult.data
+dataset/adult.test
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

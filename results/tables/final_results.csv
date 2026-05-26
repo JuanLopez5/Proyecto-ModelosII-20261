@@ -1,0 +1,9 @@
+Modelo,Mejor SMOTE,F1 CV (mu),F1 CV (sigma),IC 95% inf,IC 95% sup,F1 Test,Prec Test,Recall Test,AUC-ROC,Accuracy,Mejores params
+XGBoost,smote_15pct,0.7284,0.0057,0.7171,0.7398,0.7149,0.7195,0.7103,0.9259,0.8662,"{'learning_rate': 0.1, 'max_depth': 6, 'n_estimators': 200, 'subsample': 1.0}"
+CatBoost,smote_15pct,0.7212,0.0064,0.7084,0.734,0.7119,0.7373,0.6882,0.9247,0.8684,"{'depth': 6, 'iterations': 200, 'learning_rate': 0.1}"
+Random Forest,smote_15pct,0.7131,0.0061,0.7008,0.7253,0.6981,0.7132,0.6836,0.9161,0.8603,"{'max_depth': None, 'min_samples_leaf': 2, 'n_estimators': 200}"
+Logistic Regression,smote_15pct,0.6883,0.0036,0.681,0.6955,0.6812,0.6587,0.7054,0.9038,0.8441,"{'C': 0.1, 'solver': 'lbfgs'}"
+Decision Tree,smote_15pct,0.6867,0.004,0.6787,0.6947,0.6772,0.6853,0.6693,0.897,0.8493,"{'criterion': 'entropy', 'max_depth': 10, 'min_samples_split': 2}"
+KNN,smote_15pct,0.6738,0.009,0.6557,0.6918,0.6707,0.6219,0.7278,0.889,0.8312,"{'n_neighbors': 15, 'weights': 'uniform'}"
+SVM,baseline,0.6657,0.0062,0.6534,0.6781,0.6598,0.7549,0.5861,0.8995,0.8573,"{'C': 1, 'gamma': 'scale'}"
+MLP,smote_10pct,0.6707,0.0076,0.6556,0.6858,0.6573,0.6374,0.6784,0.8893,0.8329,"{'alpha': 0.001, 'hidden_layer_sizes': (100,)}"

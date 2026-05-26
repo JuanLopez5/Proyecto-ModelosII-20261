@@ -1,0 +1,3 @@
+Modelo,Espacio,F1 CV (mu),F1 CV (sigma),IC 95% inf,IC 95% sup,F1 Test,AUC-ROC,Prec Test,Recall Test,Accuracy,n_components,Reduccion (%)
+XGBoost,UMAP,0.6382,0.006,0.6262,0.6502,0.618,0.8569,0.6059,0.6305,0.8159,30,65.91
+CatBoost,UMAP,0.6343,0.0079,0.6185,0.65,0.6158,0.8543,0.6115,0.6201,0.8172,30,65.91
